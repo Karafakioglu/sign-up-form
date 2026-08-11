@@ -3,4 +3,13 @@
   font-weight: 400;
   font-style: normal;
 }
-
+.main{
+  height: 100vh;
+  display: flex;
+}
+.left-section{
+  background-image: url(background.jpg);
+  background-size: cover;
+  width: 40%;
+  flex-shrink: 0;
+}
